@@ -1,0 +1,3 @@
+[console_scripts]
+takeoff = autopilot.takeoff:main
+
