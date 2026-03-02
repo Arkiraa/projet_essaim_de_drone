@@ -9,7 +9,13 @@ setup.py
 ../../build/autopilot/autopilot.egg-info/top_level.txt
 ../../build/autopilot/autopilot.egg-info/zip-safe
 autopilot/__init__.py
+autopilot/drone_tf_broadcaster.py
+autopilot/keyboard_control.py
 autopilot/takeoff.py
+launch/map_server.launch.py
+maps/ville_map.png
+maps/ville_map.yaml
+maps/ville_map1.png
 resource/autopilot
 test/test_copyright.py
 test/test_flake8.py

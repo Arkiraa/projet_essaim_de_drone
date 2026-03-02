@@ -1,3 +1,5 @@
 [console_scripts]
+keyboard_control = autopilot.keyboard_control:main
 takeoff = autopilot.takeoff:main
+tf_broadcaster = autopilot.drone_tf_broadcaster:main
 

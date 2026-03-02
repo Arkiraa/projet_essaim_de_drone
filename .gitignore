@@ -2,5 +2,8 @@ PX4-Autopilot/
 ros_gz_bridge_ws/build/
 ros_gz_bridge_ws/install/
 ros_gz_bridge_ws/log/
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
 *.pyc
 __pycache__/
