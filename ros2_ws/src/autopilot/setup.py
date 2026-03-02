@@ -1,4 +1,6 @@
 from setuptools import find_packages, setup
+import os
+from glob import glob
 
 package_name = 'autopilot'
 
@@ -10,6 +12,8 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
+        (os.path.join('share', package_name, 'launch'), glob('launch/*.launch.py')),
+        (os.path.join('share', package_name, 'maps'), glob('maps/*')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -25,6 +29,8 @@ setup(
     entry_points={
         'console_scripts': [
             'takeoff = autopilot.takeoff:main',
+            'tf_broadcaster = autopilot.drone_tf_broadcaster:main',
+            'keyboard_control = autopilot.keyboard_control:main',
         ],
     },
 )
