@@ -1,1 +1,1 @@
-VehicleCommand request
+/home/max/Documents/drone_autonome/ros2_ws/build/px4_msgs/rosidl_cmake/srv/VehicleCommand_Request.msg

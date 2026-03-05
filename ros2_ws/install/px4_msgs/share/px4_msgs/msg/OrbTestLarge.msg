@@ -1,5 +1,1 @@
-uint64 timestamp		# time since system start (microseconds)
-
-int32 val
-
-uint8[512] junk
+/home/max/Documents/drone_autonome/ros2_ws/src/px4_msgs/msg/OrbTestLarge.msg

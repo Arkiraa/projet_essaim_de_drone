@@ -1,3 +1,1 @@
-uint64 timestamp		# time since system start (microseconds)
-int32 return_value
-uint32 return_sequence
+/home/max/Documents/drone_autonome/ros2_ws/src/px4_msgs/msg/QshellRetval.msg

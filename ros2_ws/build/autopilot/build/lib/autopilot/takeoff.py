@@ -65,8 +65,13 @@ class TakeoffControl(Node):
         # 2. Consigne de position (Aller à 5m de haut)
         # NED : North, East, Down. Donc -5.0 = 5m vers le ciel.
         msg_traj = TrajectorySetpoint()
-        msg_traj.position = [0.0, 0.0, -5.0]
+        msg_traj.position = [0.0, 0.0 , -5.0]
         msg_traj.yaw = -3.14 # Face au sud
+
+        msg_traj.velocity = [float('nan'), float('nan'), float('nan')]
+        msg_traj.acceleration = [float('nan'), float('nan'), float('nan')]
+        msg_traj.jerk = [float('nan'), float('nan'), float('nan')]
+
         msg_traj.timestamp = int(self.get_clock().now().nanoseconds / 1000)
         self.trajectory_setpoint_publisher_.publish(msg_traj)
 

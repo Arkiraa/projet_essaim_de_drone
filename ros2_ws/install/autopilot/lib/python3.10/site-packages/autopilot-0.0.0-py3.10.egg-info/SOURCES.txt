@@ -11,6 +11,7 @@ setup.py
 autopilot/__init__.py
 autopilot/drone_tf_broadcaster.py
 autopilot/keyboard_control.py
+autopilot/nav2_px4_bridge.py
 autopilot/takeoff.py
 launch/map_server.launch.py
 maps/ville_map.png

@@ -1,0 +1,8 @@
+[0.000000] (-) TimerEvent: {}
+[0.000363] (-) JobUnselected: {'identifier': 'microxrcedds_agent'}
+[0.000394] (-) JobUnselected: {'identifier': 'px4'}
+[0.000411] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000429] (autopilot) JobQueued: {'identifier': 'autopilot', 'dependencies': OrderedDict([('px4_msgs', '/home/max/Documents/drone_autonome/install/px4_msgs')])}
+[0.000450] (autopilot) JobStarted: {'identifier': 'autopilot'}
+[0.007536] (autopilot) JobEnded: {'identifier': 'autopilot', 'rc': 1}
+[0.017830] (-) EventReactorShutdown: {}

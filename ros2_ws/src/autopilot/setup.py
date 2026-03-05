@@ -31,6 +31,7 @@ setup(
             'takeoff = autopilot.takeoff:main',
             'tf_broadcaster = autopilot.drone_tf_broadcaster:main',
             'keyboard_control = autopilot.keyboard_control:main',
+            'nav2_bridge = autopilot.nav2_px4_bridge:main',
         ],
     },
 )

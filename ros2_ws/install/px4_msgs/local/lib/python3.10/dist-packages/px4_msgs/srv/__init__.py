@@ -1,1 +1,1 @@
-from px4_msgs.srv._vehicle_command import VehicleCommand  # noqa: F401
+/home/max/Documents/drone_autonome/ros2_ws/build/px4_msgs/rosidl_generator_py/px4_msgs/srv/__init__.py

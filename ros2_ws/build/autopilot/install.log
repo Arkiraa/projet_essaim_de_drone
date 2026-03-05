@@ -2,10 +2,12 @@
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/python3.10/site-packages/autopilot/takeoff.py
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/python3.10/site-packages/autopilot/keyboard_control.py
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/python3.10/site-packages/autopilot/drone_tf_broadcaster.py
+/home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/python3.10/site-packages/autopilot/nav2_px4_bridge.py
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/python3.10/site-packages/autopilot/__pycache__/__init__.cpython-310.pyc
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/python3.10/site-packages/autopilot/__pycache__/takeoff.cpython-310.pyc
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/python3.10/site-packages/autopilot/__pycache__/keyboard_control.cpython-310.pyc
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/python3.10/site-packages/autopilot/__pycache__/drone_tf_broadcaster.cpython-310.pyc
+/home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/python3.10/site-packages/autopilot/__pycache__/nav2_px4_bridge.cpython-310.pyc
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/share/ament_index/resource_index/packages/autopilot
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/share/autopilot/package.xml
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/share/autopilot/launch/map_server.launch.py
@@ -20,5 +22,6 @@
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/python3.10/site-packages/autopilot-0.0.0-py3.10.egg-info/dependency_links.txt
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/python3.10/site-packages/autopilot-0.0.0-py3.10.egg-info/entry_points.txt
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/autopilot/keyboard_control
+/home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/autopilot/nav2_bridge
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/autopilot/takeoff
 /home/max/Documents/drone_autonome/ros2_ws/install/autopilot/lib/autopilot/tf_broadcaster

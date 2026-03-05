@@ -1,0 +1,1 @@
+/home/max/Documents/drone_autonome/ros2_ws/build/px4_msgs/rosidl_generator_py/px4_msgs/__init__.py
